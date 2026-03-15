@@ -1,0 +1,90 @@
+--- OYUN BAŞLADI ---
+UPDATE → itemSpawned x=7 y=0
+UPDATE → itemMove y=1
+UPDATE → itemMove y=2
+UPDATE → itemMove y=3
+UPDATE → itemMove y=4
+UPDATE → itemMove y=5
+UPDATE → itemMove y=6
+INPUT → key=RightArrow playerX=8
+UPDATE → itemMove y=7
+INPUT → key=LeftArrow playerX=7
+UPDATE → itemMove y=8
+UPDATE → itemMove y=9
+UPDATE → itemMove y=10
+UPDATE → itemMove y=11
+COLLISION → score=1
+UPDATE → itemSpawned x=8 y=0
+UPDATE → itemMove y=1
+UPDATE → itemMove y=2
+INPUT → key=RightArrow playerX=8
+UPDATE → itemMove y=3
+INPUT → key=RightArrow playerX=9
+INPUT → key=LeftArrow playerX=8
+UPDATE → itemMove y=4
+UPDATE → itemMove y=5
+UPDATE → itemMove y=6
+UPDATE → itemMove y=7
+UPDATE → itemMove y=8
+UPDATE → itemMove y=9
+UPDATE → itemMove y=10
+UPDATE → itemMove y=11
+COLLISION → score=2
+UPDATE → itemSpawned x=7 y=0
+UPDATE → itemMove y=1
+INPUT → key=LeftArrow playerX=7
+UPDATE → itemMove y=2
+UPDATE → itemMove y=3
+UPDATE → itemMove y=4
+UPDATE → itemMove y=5
+UPDATE → itemMove y=6
+UPDATE → itemMove y=7
+UPDATE → itemMove y=8
+UPDATE → itemMove y=9
+UPDATE → itemMove y=10
+UPDATE → itemMove y=11
+COLLISION → score=3
+UPDATE → itemSpawned x=3 y=0
+UPDATE → itemMove y=1
+INPUT → key=LeftArrow playerX=6
+UPDATE → itemMove y=2
+INPUT → key=LeftArrow playerX=5
+UPDATE → itemMove y=3
+INPUT → key=LeftArrow playerX=4
+UPDATE → itemMove y=4
+INPUT → key=LeftArrow playerX=3
+UPDATE → itemMove y=5
+UPDATE → itemMove y=6
+UPDATE → itemMove y=7
+UPDATE → itemMove y=8
+UPDATE → itemMove y=9
+UPDATE → itemMove y=10
+UPDATE → itemMove y=11
+COLLISION → score=4
+UPDATE → itemSpawned x=10 y=0
+UPDATE → itemMove y=1
+INPUT → key=RightArrow playerX=4
+UPDATE → itemMove y=2
+INPUT → key=RightArrow playerX=5
+UPDATE → itemMove y=3
+INPUT → key=RightArrow playerX=6
+UPDATE → itemMove y=4
+INPUT → key=RightArrow playerX=7
+INPUT → key=RightArrow playerX=8
+UPDATE → itemMove y=5
+INPUT → key=RightArrow playerX=9
+UPDATE → itemMove y=6
+INPUT → key=RightArrow playerX=10
+UPDATE → itemMove y=7
+UPDATE → itemMove y=8
+UPDATE → itemMove y=9
+UPDATE → itemMove y=10
+UPDATE → itemMove y=11
+COLLISION → score=5
+UPDATE → itemSpawned x=11 y=0
+UPDATE → itemMove y=1
+UPDATE → itemMove y=2
+UPDATE → itemMove y=3
+UPDATE → itemMove y=4
+UPDATE → itemMove y=5
+UPDATE → itemMove y=6
